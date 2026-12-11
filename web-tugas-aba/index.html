@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abraham Ropinaldo - Kelas XI B SMA Sint Carolus</title>
+    <style>
+        /* Pengaturan Dasar & Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #2d3436;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Navigasi / Header */
+        header {
+            background-color: #5b46e8;
+            color: #ffffff;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+        }
+
+        header h1 {
+            font-size: 1.35rem;
+            letter-spacing: 0.4px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.25s ease;
+        }
+
+        nav a:hover {
+            color: #dfe6e9;
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* Bagian Utama (Hero Section) */
+        .hero {
+            background: linear-gradient(135deg, #5b46e8 0%, #8c7ae6 100%);
+            color: #ffffff;
+            text-align: center;
+            padding: 84px 20px;
+        }
+
+        .hero h2 {
+            font-size: 2.3rem;
+            margin-bottom: 14px;
+            line-height: 1.25;
+        }
+
+        .hero p {
+            font-size: 1.05rem;
+            max-width: 640px;
+            margin: 0 auto 28px;
+            color: #f5f6fa;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: #ffffff;
+            color: #5b46e8;
+            padding: 12px 28px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+            background-color: #f8f9ff;
+        }
+
+        /* Bagian Konten Umum */
+        .container {
+            max-width: 1000px;
+            margin: 48px auto;
+            padding: 0 20px;
+            scroll-margin-top: 80px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 1.9rem;
+            color: #5b46e8;
+            margin-bottom: 28px;
+        }
+
+        /* Kartu Profil / Tentang Saya */
+        .about-card {
+            background-color: #ffffff;
+            padding: 32px 28px;
+            border-radius: 14px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .about-card p {
+            max-width: 740px;
+            margin: 0 auto;
+        }
+
+        /* Grid Karya / Hobi */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 24px;
+            border-radius: 14px;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+            border-top: 4px solid #5b46e8;
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+        }
+
+        .card h3 {
+            color: #5b46e8;
+            margin-bottom: 10px;
+            font-size: 1.15rem;
+        }
+
+        /* Bagian Kontak */
+        .contact-box {
+            background-color: #ffffff;
+            padding: 32px 24px;
+            border-radius: 14px;
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-info {
+            margin-top: 14px;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .contact-info a {
+            color: #5b46e8;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #2d3436;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 56px;
+            font-size: 0.9rem;
+        }
+
+        /* Responsif untuk Layar HP */
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 10px;
+                padding: 1rem 4%;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .hero {
+                padding: 64px 16px;
+            }
+
+            .hero h2 {
+                font-size: 1.85rem;
+            }
+
+            .section-title {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Bagian Navigasi -->
+    <header>
+        <h1>Abraham Ropinaldo</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#project">Project</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Bagian Sambutan (Hero) -->
+    <section id="home" class="hero">
+        <h2>Halo, Saya Abraham Ropinaldo!</h2>
+        <p>Siswa kelas XI B SMA Sint Carolus. Selamat datang di website tugas akhir saya yang dirancang di Visual Studio Code dan di-hosting melalui GitHub Pages.</p>
+        <a href="#about" class="btn">Tentang Saya</a>
+    </section>
+
+    <!-- Bagian Tentang Saya -->
+    <section id="about" class="container">
+        <h2 class="section-title">Tentang Saya</h2>
+        <div class="about-card">
+            <p>Perkenalkan, nama saya <strong>Abraham Ropinaldo</strong> dari kelas <strong>XI B</strong> di <strong>SMA Sint Carolus</strong>. Halaman ini dibuat untuk memenuhi tugas akhir individu pembuatan website, hosting di GitHub, serta pembuatan QR Code.</p>
+        </div>
+    </section>
+
+    <!-- Bagian Karya / Hobi -->
+    <section id="project" class="container">
+        <h2 class="section-title">Karya &amp; Minat</h2>
+        <div class="grid">
+            <article class="card">
+                <h3>1. Pengembangan Web</h3>
+                <p>Menyusun struktur halaman dan gaya tampilan menggunakan HTML dan CSS di Visual Studio Code.</p>
+            </article>
+            <article class="card">
+                <h3>2. Proyek Kelas XI B</h3>
+                <p>Menyelesaikan tugas individu dan proyek sekolah dengan tampilan yang rapi serta mudah diakses.</p>
+            </article>
+            <article class="card">
+                <h3>3. Eksplorasi Digital</h3>
+                <p>Mempelajari cara publikasi web sederhana
